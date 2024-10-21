@@ -10,7 +10,7 @@ Este é um exemplo de README para demonstrar o uso de Markdown e seus símbolos 
 
 Os títulos são criados usando `#`. Você pode ter até 6 níveis de títulos, variando de `#` a `######`:
 
-```md
+
 # Título 1
 ## Título 2
 ### Título 3
