@@ -9,7 +9,7 @@
 
 ### Docente
 - **Nome**: AAAA
-- **E-mail**: [E-mail](mailto:AAAA@ualg.pt)
+- **E-mail**: [AAAA@ualg.pt](mailto:AAAA@ualg.pt)
 
 ### Objectivos
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes à produção e publicação de informação. (...)
@@ -52,7 +52,7 @@ int main() {
 
 ### Docente
 - **Nome**: CCCC
-- **E-mail**:[E-mail](mailto:AAAA@.pt)
+- **E-mail**:[AAAA@.pt](mailto:AAAA@.pt)
 
 ### Objectivos
 Esta disciplina pretende introduzir os conceitos matemáticos (...)
