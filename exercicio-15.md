@@ -1,5 +1,3 @@
-Aqui está o conteúdo da imagem inteiramente em markdown:
-
 
 # LTIC
 
@@ -59,5 +57,3 @@ int main() {
 ### Objectivos
 Esta disciplina pretende introduzir os conceitos matemáticos (...)
 
-
-Agora, o conteúdo completo da imagem foi traduzido inteiramente para markdown, incluindo as informações, objetivos e o código apresentado.
